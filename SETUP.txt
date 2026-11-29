@@ -1,25 +1,27 @@
-RA FAHIM — RAFahim.com THEME GITHUB PROFILE
-===========================================
+RA FAHIM — GITHUB PROFILE REFRESH
+================================
 
-PACKAGE CONTENTS
-- README.md: profile README aligned with the light, airy blue/cyan identity section on rafahim.com
-- assets/ra-fahim-identity-orbit.gif: original 32-frame animated identity header; no logo inside the header
-- assets/ra-fahim-logo.webp: your supplied logo used in the About section only
-- header-preview.png: static preview of the animation
+WHAT IS INCLUDED
+- README.md — refreshed profile, no project listing
+- assets/ra-fahim-animated-header.gif — exact earlier dark animated header, reused unchanged
+- assets/developer-identity.svg — light-blue identity graphic inspired by rafahim.com
+- assets/ra-fahim-logo.webp — supplied logo used below the header in the About section
 
 INSTALL
 1. Open https://github.com/rafahim/rafahim
-2. Replace the repository README.md with this package's README.md.
-3. Upload the complete assets folder to the repository root.
-4. Commit the changes.
+2. Replace the repository's README.md with this package's README.md
+3. Upload/merge the included assets folder at the repository root
+4. Commit changes
 
-DESIGN
-- Palette: ice blue, white, cyan and deep slate, based on the developer identity section on rafahim.com.
-- Header: central RA Fahim identity circle, orbital path and floating identity cards (Core Skills, What I Build, Mindset, Approach, Experience).
-- No project showcase/listing section.
-- All social links from your earlier list are included, plus GitHub and the WhatsApp contact link shown on rafahim.com.
-- Wishly donation link: https://wishly.bd/donate
+DESIGN NOTES
+- Header is the same earlier dark navy animated banner; it has not been redesigned.
+- The rest of the README uses rafahim.com-inspired light-blue/cyan accents.
+- No project list or project cards are included.
+- All previously supplied social profiles are included, plus WhatsApp and email.
+- Wishly Donate link: https://wishly.bd/donate
+- Profile facts (2 years, 11 live products, 5+ core technologies) match the current portfolio copy.
 
 NOTES
-- GitHub README does not execute JavaScript. The hero motion is an animated GIF.
-- Keep README.md and assets/ at the same repository level so relative links resolve.
+- GitHub README does not run JavaScript. The animated header is a GIF.
+- Keep README.md and assets/ at the same repository level.
+- The social destinations are retained from the URLs supplied earlier; review any account-specific link if it has changed.
