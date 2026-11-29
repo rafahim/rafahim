@@ -1,27 +1,25 @@
-RA FAHIM — GITHUB PROFILE README
-================================
+RA FAHIM — RAFahim.com THEME GITHUB PROFILE
+===========================================
 
 PACKAGE CONTENTS
-- README.md: Complete GitHub profile README, inspired by rafahim.com
-- assets/ra-fahim-logo.webp: Your supplied logo, copied without editing
+- README.md: profile README aligned with the light, airy blue/cyan identity section on rafahim.com
+- assets/ra-fahim-identity-orbit.gif: original 32-frame animated identity header; no logo inside the header
+- assets/ra-fahim-logo.webp: your supplied logo used in the About section only
+- header-preview.png: static preview of the animation
 
 INSTALL
 1. Open https://github.com/rafahim/rafahim
-2. Open README.md and choose Edit (pencil icon).
-3. Replace the existing README content with the included README.md.
-4. In the same repository, upload the assets folder and its file:
-   assets/ra-fahim-logo.webp
-5. Commit the changes.
+2. Replace the repository README.md with this package's README.md.
+3. Upload the complete assets folder to the repository root.
+4. Commit the changes.
+
+DESIGN
+- Palette: ice blue, white, cyan and deep slate, based on the developer identity section on rafahim.com.
+- Header: central RA Fahim identity circle, orbital path and floating identity cards (Core Skills, What I Build, Mindset, Approach, Experience).
+- No project showcase/listing section.
+- All social links from your earlier list are included, plus GitHub and the WhatsApp contact link shown on rafahim.com.
+- Wishly donation link: https://wishly.bd/donate
 
 NOTES
-- The README uses the 11 projects currently listed on https://rafahim.com/projects.
-- Each project screenshot is embedded from the portfolio's Cloudinary image URL.
-- The Wishly donation CTA links to https://wishly.bd/donate.
-- All social links from the supplied GPRM README are retained, Discord's malformed
-  invite URL is corrected, and WhatsApp is included as an extra contact option.
-- JavaScript does not execute inside GitHub README files. The typing line and stats
-  use hosted SVG services. Existing GitHub Actions contribution-snake workflow is
-  not replaced or duplicated by this package.
-
-If your repository already has an assets folder, upload the logo into that folder
-rather than replacing unrelated files.
+- GitHub README does not execute JavaScript. The hero motion is an animated GIF.
+- Keep README.md and assets/ at the same repository level so relative links resolve.
