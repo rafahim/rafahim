@@ -1,99 +1,210 @@
-# 👋 Hey, I'm RA Fahim
+ <div align="center">
+  
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:123B65,100:087EA4&height=220&section=header&text=RA%20FAHIM&fontSize=62&fontColor=FFFFFF&fontAlignY=38&desc=WEB%20DEVELOPER%20%7C%20CREATOR%20%7C%20BUILDER&descSize=16&descAlignY=60&animation=fadeIn" />
 
-### Web Developer & Creator from Bangladesh 🇧🇩
+<a href="https://git.io/typing-svg">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Ideas+Into+Digital+Products;Creating+Modern+Web+Experiences;Developing+SaaS+%26+Full-Stack+Applications;Always+Learning.+Always+Building." alt="Typing SVG" />
+</a>
 
-I build modern websites, web applications, SaaS products, e-commerce platforms, and practical digital solutions.
+<br/>
 
-I enjoy turning ideas into real-world products — from planning and designing to development, deployment, and optimization. My focus is on creating digital experiences that are useful, reliable, responsive, and easy to use.
+<a href="https://rafahim.com/">
+<img src="https://img.shields.io/badge/PORTFOLIO-rafahim.com-0D1117?style=for-the-badge&logo=firefox&logoColor=58A6FF" />
+</a>
+<a href="mailto:dev@rafahim.com">
+<img src="https://img.shields.io/badge/EMAIL-LET'S%20TALK-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+<a href="https://github.com/rafahim">
+<img src="https://img.shields.io/badge/GITHUB-@rafahim-0D1117?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
 
-- 🚀 Founder of **Wishly** — a platform for creating personalized websites for special moments.
-- 💻 Building full-stack web applications and digital products.
-- 🎯 Focused on clean UI, performance, scalability, and user experience.
-- 🌱 Always learning, experimenting, and improving my development skills.
-- 📍 Based in Bangladesh.
-
-🌐 **Portfolio:** [rafahim.com](https://rafahim.com/)
-
----
-
-## 🛠️ What I Do
-
-- **Web Development:** Modern, responsive websites and full-stack applications.
-- **SaaS & Digital Products:** Building practical products that solve real-world problems.
-- **E-commerce:** Online stores, business platforms, and custom shopping experiences.
-- **Backend Development:** APIs, databases, authentication, and admin dashboards.
-- **UI & UX:** Clean interfaces with a focus on usability and accessibility.
+</div>
 
 ---
 
-## 💻 Tech Stack
+## 👨‍💻 About Me
 
-**Frontend Development**
+<img align="right" width="150" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" />
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white)
+Hi! I'm **RA Fahim**, a Web Developer & Creator from Bangladesh 🇧🇩
 
-**Backend & Database**
+I turn ideas into digital experiences by building modern websites, web applications, SaaS products, e-commerce platforms, and practical digital solutions.
 
-![Node.js](https://img.shields.io/badge/Node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3ECF8E?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+I enjoy the complete development journey — from an initial idea to design, development, deployment, and continuous improvement.
 
-**Tools & Platforms**
+- 🚀 Building modern and scalable web applications.
+- 💡 Founder of **Wishly** — creating personalized websites for special moments.
+- 🎨 Passionate about clean UI and engaging user experiences.
+- ⚡ Interested in full-stack development and SaaS products.
+- 🌱 Continuously learning and exploring new technologies.
+- 🎯 Focused on building products that solve real-world problems.
 
-![Git](https://img.shields.io/badge/Git-F05033?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2671E5?style=for-the-badge&logo=githubactions&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)
-![Cloudflare](https://img.shields.io/badge/Cloudflare-F38020?style=for-the-badge&logo=cloudflare&logoColor=white)
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
-![WordPress](https://img.shields.io/badge/WordPress-117AC9?style=for-the-badge&logo=wordpress&logoColor=white)
-![WooCommerce](https://img.shields.io/badge/WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white)
+<br clear="right"/>
 
----
+## ✨ What I Do
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 🌐 Web Development
+Modern, responsive and user-friendly websites with attention to performance and design.
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Full-Stack Development
+Building complete applications with frontend, backend, APIs and databases.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🚀 SaaS & Digital Products
+Turning ideas into useful, accessible and practical digital products.
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 E-commerce Solutions
+Developing online stores, admin dashboards and business-focused platforms.
+
+</td>
+</tr>
+</table>
 
 ## 🚀 Featured Projects
 
-| Project | Description |
-|---|---|
-| **Wishly** | A platform for creating and sharing personalized websites for special moments. |
-| **SITES.BD** | One of my web development projects. |
-| **Elite Global** | A business-focused digital project. |
-| **Office by Global Skill Lab** | A professional web project. |
+<table>
+<tr>
+<td width="50%" valign="top">
 
-🌐 Explore more projects and my work at [rafahim.com](https://rafahim.com/).
+### 💝 Wishly
+A platform for creating personalized interactive websites for birthdays, anniversaries, proposals and special moments.
+
+**Tech:** Next.js · Supabase · Web Technologies
+
+<a href="https://wishly.rafahim.com/">
+<img src="https://img.shields.io/badge/EXPLORE%20WISHLY-0D1117?style=for-the-badge&logo=vercel&logoColor=58A6FF" />
+</a>
+
+</td>
+<td width="50%" valign="top">
+
+### 🌍 Personal Portfolio
+My personal space showcasing my work, skills, projects and development journey.
+
+**Tech:** Modern Web Technologies
+
+<a href="https://rafahim.com/">
+<img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-0D1117?style=for-the-badge&logo=firefox&logoColor=58A6FF" />
+</a>
+
+</td>
+</tr>
+</table>
+
+<div align="center">
+
+**More projects and experiments:** [Explore my portfolio →](https://rafahim.com/)
+
+</div>
 
 ---
 
-## 📊 GitHub Statistics
+## 🛠️ Tech Stack
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&theme=transparent&hide_border=true&include_all_commits=true)
+### Languages & Core Technologies
 
-![GitHub Streak](https://streak-stats.demolab.com/?user=rafahim&theme=transparent&hide_border=true)
+<p>
+<img src="https://skillicons.dev/icons?i=html,css,js,ts" />
+</p>
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=8&theme=transparent&hide_border=true)
+### Frontend Development
+
+<p>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,framer" />
+</p>
+
+### Backend & Database
+
+<p>
+<img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,mysql,prisma" />
+</p>
+
+### Tools & Platforms
+
+<p>
+<img src="https://skillicons.dev/icons?i=git,github,vercel,cloudflare,wordpress,figma,vscode" />
+</p>
 
 ---
 
-## 🌐 Connect With Me
+## 📊 GitHub Analytics
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=firefox&logoColor=white)](https://rafahim.com/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ra-fahim)
-[![Bluesky](https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white)](https://bsky.app/profile/ra-fahim)
-[![Behance](https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white)](https://behance.net/itsrafahim)
-[![Medium](https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white)](https://medium.com/@ra-fahim)
-[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/itsrafahim)
-[![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://youtube.com/@itsrafahim)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/zTPhzYBP6)
+<div align="center">
 
-📧 **Email:** [dev@rafahim.com](mailto:dev@rafahim.com)
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true" />
+
+<img width="49%" src="https://streak-stats.demolab.com?user=rafahim&theme=tokyonight&hide_border=true" />
+
+<br/>
+
+<img width="55%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+
+<br/>
+
+<img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=rafahim&theme=tokyonight" />
+
+</div>
 
 ---
 
-### ✨ Always Learning. Always Building. Always Improving.
+## 🌐 Let's Connect
+
+<div align="center">
+
+<a href="https://rafahim.com/">
+<img src="https://img.shields.io/badge/Website-0D1117?style=for-the-badge&logo=googlechrome&logoColor=58A6FF" />
+</a>
+<a href="https://linkedin.com/in/ra-fahim">
+<img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=0A66C2" />
+</a>
+<a href="https://bsky.app/profile/ra-fahim">
+<img src="https://img.shields.io/badge/Bluesky-0D1117?style=for-the-badge&logo=bluesky&logoColor=0285FF" />
+</a>
+<a href="https://behance.net/itsrafahim">
+<img src="https://img.shields.io/badge/Behance-0D1117?style=for-the-badge&logo=behance&logoColor=1769FF" />
+</a>
+<a href="https://medium.com/@ra-fahim">
+<img src="https://img.shields.io/badge/Medium-0D1117?style=for-the-badge&logo=medium&logoColor=FFFFFF" />
+</a>
+<a href="https://x.com/itsrafahim">
+<img src="https://img.shields.io/badge/X-0D1117?style=for-the-badge&logo=x&logoColor=FFFFFF" />
+</a>
+<a href="https://youtube.com/@itsrafahim">
+<img src="https://img.shields.io/badge/YouTube-0D1117?style=for-the-badge&logo=youtube&logoColor=FF0000" />
+</a>
+<a href="https://instagram.com/itsrafahim">
+<img src="https://img.shields.io/badge/Instagram-0D1117?style=for-the-badge&logo=instagram&logoColor=E4405F" />
+</a>
+<a href="mailto:dev@rafahim.com">
+<img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=EA4335" />
+</a>
+
+</div>
+
+---
+
+<div align="center">
+
+### 💙 Thanks for visiting!
+
+**Building the web. Creating possibilities. Turning ideas into reality.**
+
+*— RA Fahim*
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:087EA4,50:123B65,100:0D1117&height=110&section=footer" />
+
+</div>
