@@ -1,16 +1,30 @@
-RA FAHIM — GITHUB PROFILE README
+RA FAHIM — SELECTED README SECTIONS UPDATE
+==========================================
 
-This package updates only two README sections:
+This package updates only these README sections:
+- At a glance
+- What I do
 - Core toolkit
 - GitHub activity
+- Find me around the web
+- Footer
 
-The rest of the profile is preserved, including the animated header, identity artwork, About section, Support button, social links, WhatsApp and email.
+The original animated header, About Me, How I Work, Support section, logo and existing assets are preserved.
+
+MOBILE-FRIENDLY NOTES
+- Badges use compact flat-square styling and wrap naturally.
+- Skill icon groups use perline=4.
+- GitHub activity cards are stacked vertically with width=100%.
+- No wide multi-column tables are used in the updated sections.
 
 INSTALL
-1. Extract this ZIP.
-2. Replace README.md in the public rafahim/rafahim profile repository.
-3. Upload/merge the assets folder only if GitHub asks for it. The existing header and logo assets are included unchanged.
+1. Open https://github.com/rafahim/rafahim
+2. Replace README.md with this package's README.md.
+3. Keep/merge the assets folder unchanged.
 4. Commit the changes.
 
-MOBILE NOTES
-The technology groups use centred, wrapping icon rows. Activity cards use their natural responsive width and are not forced to stretch across the entire README.
+LINKS PRESERVED
+- Email: dev@rafahim.com
+- WhatsApp: https://wa.me/8801576964319
+- Support destination: https://wishly.bd/donate
+- Portfolio: https://rafahim.com/
