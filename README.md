@@ -1,6 +1,6 @@
 <div align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/ra-fahim-header-with-identity.gif" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ra-fahim-header-dark.gif" />
     <source media="(prefers-color-scheme: light)" srcset="./assets/ra-fahim-header-light.gif" />
     <img src="./assets/ra-fahim-header-light.gif" alt="RA Fahim — Web Developer &amp; Creator animated header with a developer identity badge" width="100%" />
   </picture>
@@ -67,28 +67,64 @@ Online stores, WordPress/WooCommerce solutions and custom business systems that 
   <b>Next.js</b> &nbsp;·&nbsp; <b>React</b> &nbsp;·&nbsp; <b>TypeScript</b> &nbsp;·&nbsp; <b>Tailwind CSS</b> &nbsp;·&nbsp; <b>PostgreSQL</b>
 </p>
 
-<table align="center">
-  <tr>
-    <td align="center" width="170"><b>FRONTEND</b><br /><sub>Interfaces &amp; languages</sub></td>
-    <td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind&perline=7&theme=dark" /><img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind&perline=7&theme=light" alt="nextjs, react, ts, js, html, css, tailwind" /></picture></td>
-  </tr>
-  <tr>
-    <td align="center" width="170"><b>BACKEND</b><br /><sub>APIs &amp; databases</sub></td>
-    <td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma&perline=7&theme=dark" /><img src="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma&perline=7&theme=light" alt="nodejs, nestjs, supabase, postgres, mysql, sqlite, prisma" /></picture></td>
-  </tr>
-  <tr>
-    <td align="center" width="170"><b>CLOUD</b><br /><sub>Hosting &amp; deployment</sub></td>
-    <td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure&perline=7&theme=dark" /><img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure&perline=7&theme=light" alt="vercel, netlify, cloudflare, aws, azure" /></picture></td>
-  </tr>
-  <tr>
-    <td align="center" width="170"><b>TOOLS</b><br /><sub>Workflow &amp; design</sub></td>
-    <td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma&perline=7&theme=dark" /><img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma&perline=7&theme=light" alt="git, github, gitlab, githubactions, npm, vscode, figma" /></picture></td>
-  </tr>
-</table>
+<p align="center">
+  <b>FRONTEND</b> &nbsp;<sub>Interfaces &amp; languages</sub>
+</p>
 
-<details>
-<summary><b>Also familiar with</b> &nbsp;<sub>(click to expand)</sub></summary>
-<br />
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs&theme=dark" /><img src="https://skillicons.dev/icons?i=nextjs&theme=light" width="52" height="52" alt="nextjs" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" /><img src="https://skillicons.dev/icons?i=react&theme=light" width="52" height="52" alt="react" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark" /><img src="https://skillicons.dev/icons?i=ts&theme=light" width="52" height="52" alt="ts" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js&theme=dark" /><img src="https://skillicons.dev/icons?i=js&theme=light" width="52" height="52" alt="js" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=html&theme=dark" /><img src="https://skillicons.dev/icons?i=html&theme=light" width="52" height="52" alt="html" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=css&theme=dark" /><img src="https://skillicons.dev/icons?i=css&theme=light" width="52" height="52" alt="css" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tailwind&theme=dark" /><img src="https://skillicons.dev/icons?i=tailwind&theme=light" width="52" height="52" alt="tailwind" /></picture>
+</p>
+
+<p align="center">
+  <b>BACKEND</b> &nbsp;<sub>APIs &amp; databases</sub>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs&theme=dark" /><img src="https://skillicons.dev/icons?i=nodejs&theme=light" width="52" height="52" alt="nodejs" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nestjs&theme=dark" /><img src="https://skillicons.dev/icons?i=nestjs&theme=light" width="52" height="52" alt="nestjs" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=supabase&theme=dark" /><img src="https://skillicons.dev/icons?i=supabase&theme=light" width="52" height="52" alt="supabase" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres&theme=dark" /><img src="https://skillicons.dev/icons?i=postgres&theme=light" width="52" height="52" alt="postgres" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&theme=dark" /><img src="https://skillicons.dev/icons?i=mysql&theme=light" width="52" height="52" alt="mysql" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=sqlite&theme=dark" /><img src="https://skillicons.dev/icons?i=sqlite&theme=light" width="52" height="52" alt="sqlite" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=prisma&theme=dark" /><img src="https://skillicons.dev/icons?i=prisma&theme=light" width="52" height="52" alt="prisma" /></picture>
+</p>
+
+<p align="center">
+  <b>CLOUD</b> &nbsp;<sub>Hosting &amp; deployment</sub>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vercel&theme=dark" /><img src="https://skillicons.dev/icons?i=vercel&theme=light" width="52" height="52" alt="vercel" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=netlify&theme=dark" /><img src="https://skillicons.dev/icons?i=netlify&theme=light" width="52" height="52" alt="netlify" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare&theme=dark" /><img src="https://skillicons.dev/icons?i=cloudflare&theme=light" width="52" height="52" alt="cloudflare" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=aws&theme=dark" /><img src="https://skillicons.dev/icons?i=aws&theme=light" width="52" height="52" alt="aws" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=azure&theme=dark" /><img src="https://skillicons.dev/icons?i=azure&theme=light" width="52" height="52" alt="azure" /></picture>
+</p>
+
+<p align="center">
+  <b>TOOLS</b> &nbsp;<sub>Workflow &amp; design</sub>
+</p>
+
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark" /><img src="https://skillicons.dev/icons?i=git&theme=light" width="52" height="52" alt="git" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=github&theme=dark" /><img src="https://skillicons.dev/icons?i=github&theme=light" width="52" height="52" alt="github" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=gitlab&theme=dark" /><img src="https://skillicons.dev/icons?i=gitlab&theme=light" width="52" height="52" alt="gitlab" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions&theme=dark" /><img src="https://skillicons.dev/icons?i=githubactions&theme=light" width="52" height="52" alt="githubactions" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=npm&theme=dark" /><img src="https://skillicons.dev/icons?i=npm&theme=light" width="52" height="52" alt="npm" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vscode&theme=dark" /><img src="https://skillicons.dev/icons?i=vscode&theme=light" width="52" height="52" alt="vscode" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=figma&theme=dark" /><img src="https://skillicons.dev/icons?i=figma&theme=light" width="52" height="52" alt="figma" /></picture>
+</p>
+
+<p align="center">
+  <b>ALSO FAMILIAR WITH</b>
+</p>
+
 <p align="center">
   <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" alt="Sass" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
@@ -105,7 +141,6 @@ Online stores, WordPress/WooCommerce solutions and custom business systems that 
   <img src="https://img.shields.io/badge/Gitea-609926?style=flat-square&logo=gitea&logoColor=white" alt="Gitea" />
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
-</details>
 
 <p align="center"><sub>I choose tools based on the needs of each product, not the other way around.</sub></p>
 
@@ -113,48 +148,25 @@ Online stores, WordPress/WooCommerce solutions and custom business systems that 
 
 <p align="center"><sub>A COMPACT SNAPSHOT OF MY PUBLIC GITHUB WORK</sub></p>
 
-<table align="center">
-  <tr>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/rafahim">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&include_all_commits=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&bg_color=0C1D37&title_color=44C7F4&icon_color=22D3EE&text_color=CBD5E1&border_color=1E3A5F&border_radius=12&custom_title=GitHub%20Overview" />
-        <img src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&include_all_commits=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&bg_color=F8FAFC&title_color=0284C7&icon_color=168FC1&text_color=334155&border_color=E2E8F0&border_radius=12&custom_title=GitHub%20Overview" alt="RA Fahim's GitHub overview" width="100%" />
-      </picture>
-      </a>
-    </td>
-    <td width="50%" align="center" valign="top">
-      <a href="https://github.com/rafahim">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=6&bg_color=0C1D37&title_color=44C7F4&text_color=CBD5E1&border_color=1E3A5F&border_radius=12&custom_title=Most%20Used%20Languages" />
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=6&bg_color=F8FAFC&title_color=0284C7&text_color=334155&border_color=E2E8F0&border_radius=12&custom_title=Most%20Used%20Languages" alt="Most used languages in RA Fahim's public repositories" width="100%" />
-      </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/rafahim">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rafahim&hide_border=false&background=0C1D37&border=1E3A5F&stroke=1E3A5F&ring=44C7F4&fire=22D3EE&currStreakNum=CBD5E1&sideNums=CBD5E1&currStreakLabel=44C7F4&sideLabels=CBD5E1&dates=94A3B8&border_radius=12" />
-        <img src="https://streak-stats.demolab.com?user=rafahim&hide_border=false&background=F8FAFC&border=E2E8F0&stroke=E2E8F0&ring=0284C7&fire=168FC1&currStreakNum=334155&sideNums=334155&currStreakLabel=0284C7&sideLabels=334155&dates=64748B&border_radius=12" alt="RA Fahim's GitHub contribution streak" width="80%" />
-      </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td colspan="2" align="center">
-      <a href="https://github.com/rafahim">
-      <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=rafahim&bg_color=0C1D37&color=94A3B8&line=44C7F4&point=CBD5E1&area=true&area_color=22D3EE&title_color=44C7F4&hide_border=true&custom_title=Contribution%20Graph&radius=12&height=260" />
-        <img src="https://github-readme-activity-graph.vercel.app/graph?username=rafahim&bg_color=F8FAFC&color=64748B&line=0284C7&point=334155&area=true&area_color=168FC1&title_color=0284C7&hide_border=true&custom_title=Contribution%20Graph&radius=12&height=260" alt="RA Fahim's GitHub contribution graph" width="100%" />
-      </picture>
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://github.com/rafahim">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/github-activity-dark.svg" />
+      <img src="./assets/github-activity-light.svg" alt="RA Fahim's GitHub contribution activity, streaks and calendar for the last 12 months" width="100%" />
+    </picture>
+  </a>
+</p>
 
-<p align="center"><sub>Stats update automatically. Language distribution reflects code in public repositories, not a ranking of skills.</sub></p>
+<p align="center">
+  <a href="https://github.com/rafahim">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=6&hide_border=false&bg_color=0B1426&title_color=38BDF8&text_color=CBD5E1&border_color=1E3A5F&border_radius=16&custom_title=Most%20Used%20Languages&card_width=420" />
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=6&hide_border=false&bg_color=FFFFFF&title_color=0284C7&text_color=334155&border_color=E2E8F0&border_radius=16&custom_title=Most%20Used%20Languages&card_width=420" alt="Most used languages in RA Fahim's public repositories" width="60%" />
+    </picture>
+  </a>
+</p>
+
+<p align="center"><sub>The activity card refreshes automatically every 12 hours. Language distribution reflects code in public repositories, not a ranking of skills.</sub></p>
 
 ---
 
