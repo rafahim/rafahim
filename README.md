@@ -58,42 +58,42 @@ WordPress websites, customisation, plugin setup, API connections, deployment and
 
 ## Core toolkit
 
-<p align="center"><sub>THE TOOLS I USE TO DESIGN, BUILD, SHIP AND IMPROVE DIGITAL PRODUCTS</sub></p>
-
-### Frontend & languages
+<p align="center"><sub>THE TECHNOLOGIES I USE TO DESIGN, BUILD, SHIP AND IMPROVE DIGITAL PRODUCTS</sub></p>
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,sass,php,java&theme=dark&perline=4" alt="Next.js, React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Sass, PHP and Java" />
-</p>
-
-### Backend & data
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma,firebase,appwrite&theme=dark&perline=4" alt="Node.js, NestJS, Supabase, PostgreSQL, MySQL, SQLite, Prisma, Firebase and Appwrite" />
-</p>
-
-### Cloud, platforms & CMS
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure,wordpress&theme=dark&perline=4" alt="Vercel, Netlify, Cloudflare, AWS, Azure and WordPress" />
-</p>
-
-### Developer tools & design
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma,vitest,powershell&theme=dark&perline=4" alt="Git, GitHub, GitLab, GitHub Actions, npm, VS Code, Figma, Vitest and PowerShell" />
+  <strong>01 &nbsp; FRONTEND &amp; LANGUAGES</strong><br />
+  <sub>Interfaces, styling and modern web development</sub><br /><br />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,sass,php,java&theme=dark&perline=6" alt="Next.js, React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Sass, PHP and Java" />
 </p>
 
 <p align="center">
-  <sub>ALSO WORK WITH</sub><br />
-  <img src="https://img.shields.io/badge/Framer_Motion-0C1D37?style=flat-square&logo=framer&logoColor=58C7F3" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/JWT-0C1D37?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
-  <img src="https://img.shields.io/badge/Render-0C1D37?style=flat-square&logo=render&logoColor=white" alt="Render" />
-  <img src="https://img.shields.io/badge/Oracle-0C1D37?style=flat-square&logo=oracle&logoColor=F80000" alt="Oracle" />
-  <img src="https://img.shields.io/badge/Gitea-0C1D37?style=flat-square&logo=gitea&logoColor=white" alt="Gitea" />
+  <strong>02 &nbsp; BACKEND &amp; DATA</strong><br />
+  <sub>Application logic, APIs and databases</sub><br /><br />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma,firebase,appwrite&theme=dark&perline=6" alt="Node.js, NestJS, Supabase, PostgreSQL, MySQL, SQLite, Prisma, Firebase and Appwrite" />
 </p>
 
-<p align="center"><sub>I choose tools based on the needs of each product, not the other way around.</sub></p>
+<p align="center">
+  <strong>03 &nbsp; CLOUD, PLATFORMS &amp; CMS</strong><br />
+  <sub>Deployment, hosting and content platforms</sub><br /><br />
+  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure,wordpress&theme=dark&perline=6" alt="Vercel, Netlify, Cloudflare, AWS, Azure and WordPress" />
+</p>
+
+<p align="center">
+  <strong>04 &nbsp; DEVELOPER TOOLS &amp; DESIGN</strong><br />
+  <sub>Version control, workflow and product design</sub><br /><br />
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma,vitest,powershell&theme=dark&perline=6" alt="Git, GitHub, GitLab, GitHub Actions, npm, VS Code, Figma, Vitest and PowerShell" />
+</p>
+
+<p align="center">
+  <sub>ALSO WORK WITH</sub><br /><br />
+  <img src="https://img.shields.io/badge/Framer_Motion-101827?style=flat-square&logo=framer&logoColor=58C7F3" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/JWT-101827?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Render-101827?style=flat-square&logo=render&logoColor=white" alt="Render" />
+  <img src="https://img.shields.io/badge/Oracle-101827?style=flat-square&logo=oracle&logoColor=F80000" alt="Oracle" />
+  <img src="https://img.shields.io/badge/Gitea-101827?style=flat-square&logo=gitea&logoColor=white" alt="Gitea" />
+</p>
+
+<p align="center"><sub>I choose tools based on what each product needs — keeping the stack practical, focused and maintainable.</sub></p>
 
 ## GitHub activity
 
@@ -101,24 +101,23 @@ WordPress websites, customisation, plugin setup, API connections, deployment and
 
 <p align="center">
   <a href="https://github.com/rafahim">
-    <img src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&include_all_commits=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_border=true&bg_color=0C1D37&title_color=44C7F4&icon_color=22D3EE&text_color=CBD5E1&border_radius=14&custom_title=RA%20Fahim%27s%20GitHub%20Overview" alt="RA Fahim's GitHub overview" width="100%" />
+    <img src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&include_all_commits=true&hide=prs%2Cissues&hide_rank=true&hide_border=true&bg_color=0D1117&title_color=58C7F3&icon_color=22D3EE&text_color=C9D1D9" alt="RA Fahim's GitHub statistics" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/rafahim">
-    <img src="https://streak-stats.demolab.com?user=rafahim&theme=dark&hide_border=true&background=0C1D37&ring=44C7F4&fire=22D3EE&currStreakLabel=44C7F4&sideLabels=CBD5E1&dates=94A3B8" alt="RA Fahim's GitHub contribution streak" width="100%" />
+    <img src="https://streak-stats.demolab.com?user=rafahim&theme=dark&hide_border=true&background=0D1117&ring=58C7F3&fire=22D3EE&currStreakLabel=58C7F3&sideLabels=C9D1D9&dates=8B9BB4" alt="RA Fahim's GitHub contribution streak" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/rafahim">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=8&hide_border=true&bg_color=0C1D37&title_color=44C7F4&text_color=CBD5E1&border_radius=14&card_width=495" alt="Most used languages in RA Fahim's public repositories" width="100%" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=6&hide_border=true&bg_color=0D1117&title_color=58C7F3&text_color=C9D1D9" alt="Most used languages in RA Fahim's public repositories" />
   </a>
 </p>
 
 <p align="center"><sub>Stats update automatically. Language distribution reflects code in public repositories, not a ranking of skills.</sub></p>
-
 ---
 
 <div align="center">

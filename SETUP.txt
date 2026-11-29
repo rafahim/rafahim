@@ -1,25 +1,16 @@
-RA FAHIM — MOBILE-FRIENDLY GITHUB PROFILE README
-================================================
+RA FAHIM — GITHUB PROFILE README
 
-PACKAGE CONTENTS
-- README.md: updated profile README
-- assets/ra-fahim-header-with-identity.gif: existing animated header + identity badge
-- assets/ra-fahim-logo.webp: personal logo used in About Me
+This package updates only two README sections:
+- Core toolkit
+- GitHub activity
 
-WHAT CHANGED
-- Removed side-by-side HTML tables from the overview, toolkit, activity and social sections.
-- Rebuilt the Core Toolkit as vertically stacked icon groups; icons use perline=4 to fit smaller screens.
-- Stacked GitHub overview, streak and language cards vertically.
-- Changed social links to separate wrapping badge rows instead of a two-column table.
-- Added WhatsApp next to Email in Direct Contact.
-- Kept the existing animated header, logo, support link and all existing social destinations.
+The rest of the profile is preserved, including the animated header, identity artwork, About section, Support button, social links, WhatsApp and email.
 
 INSTALL
-1. Open https://github.com/rafahim/rafahim
-2. Replace README.md with this package's README.md.
-3. Upload/merge the complete assets folder at the repository root.
+1. Extract this ZIP.
+2. Replace README.md in the public rafahim/rafahim profile repository.
+3. Upload/merge the assets folder only if GitHub asks for it. The existing header and logo assets are included unchanged.
 4. Commit the changes.
 
-NOTES
-- The WhatsApp link uses the previously configured public contact URL: https://wa.me/8801576964319
-- External image badges, Skill Icons and GitHub statistics require an internet connection.
+MOBILE NOTES
+The technology groups use centred, wrapping icon rows. Activity cards use their natural responsive width and are not forced to stretch across the entire README.
