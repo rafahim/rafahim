@@ -1,20 +1,27 @@
-RA FAHIM — GITHUB PROFILE README KIT
+RA FAHIM — GITHUB PROFILE README
+================================
 
-FILES
-- README.md: replace the current profile README with this file.
-- assets/ra-fahim-header.gif: upload this folder to the root of the profile repository.
+PACKAGE CONTENTS
+- README.md: Complete GitHub profile README, inspired by rafahim.com
+- assets/ra-fahim-logo.webp: Your supplied logo, copied without editing
 
 INSTALL
-1) Open https://github.com/rafahim/rafahim
-2) Replace README.md with the README.md from this package.
-3) Upload the assets/ folder to the repository root. Keep the folder name and file name unchanged.
-4) Commit the changes to main.
-
-CONTRIBUTION SNAKE
-Your profile repository already has a .github/workflows/snake.yml workflow. Do NOT add a second snake workflow.
-After updating the README, open the Actions tab, select "Generate contribution snake", and run it once with workflow_dispatch. The README is configured to display the dark SVG from the output branch. The old image currently returns 404 until the workflow successfully creates/publishes that branch.
+1. Open https://github.com/rafahim/rafahim
+2. Open README.md and choose Edit (pencil icon).
+3. Replace the existing README content with the included README.md.
+4. In the same repository, upload the assets folder and its file:
+   assets/ra-fahim-logo.webp
+5. Commit the changes.
 
 NOTES
-- JavaScript cannot execute inside GitHub README files. The hero is a real animated GIF; the typing line and stats are image/SVG widgets.
-- Project screenshots load from the portfolio's Cloudinary-hosted previews.
-- This package does not change your GitHub bio, profile avatar, pinned repositories, repository settings, or account details.
+- The README uses the 11 projects currently listed on https://rafahim.com/projects.
+- Each project screenshot is embedded from the portfolio's Cloudinary image URL.
+- The Wishly donation CTA links to https://wishly.bd/donate.
+- All social links from the supplied GPRM README are retained, Discord's malformed
+  invite URL is corrected, and WhatsApp is included as an extra contact option.
+- JavaScript does not execute inside GitHub README files. The typing line and stats
+  use hosted SVG services. Existing GitHub Actions contribution-snake workflow is
+  not replaced or duplicated by this package.
+
+If your repository already has an assets folder, upload the logo into that folder
+rather than replacing unrelated files.
