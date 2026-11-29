@@ -1,27 +1,20 @@
-RA FAHIM — GITHUB PROFILE REFRESH
-================================
+RA FAHIM — DARK MATCHED IDENTITY HEADER
+======================================
 
-WHAT IS INCLUDED
-- README.md — refreshed profile, no project listing
-- assets/ra-fahim-animated-header.gif — exact earlier dark animated header, reused unchanged
-- assets/developer-identity.svg — light-blue identity graphic inspired by rafahim.com
-- assets/ra-fahim-logo.webp — supplied logo used below the header in the About section
+WHAT CHANGED
+- The original animated header text and left side remain unchanged.
+- The right-side identity badge background now uses the same deep-navy palette as the original header.
+- The pale blue/white identity panel has been removed.
+- Orbit rings, cards and the central identity medallion use cyan/blue accents with dark navy surfaces.
+- No project listing is included in the README.
+- All supplied social links remain grouped by category.
+- The donation button label is only “Support” and links to https://wishly.bd/donate.
 
 INSTALL
 1. Open https://github.com/rafahim/rafahim
-2. Replace the repository's README.md with this package's README.md
-3. Upload/merge the included assets folder at the repository root
+2. Replace README.md with this package's README.md
+3. Upload/merge the complete assets folder at repository root
 4. Commit changes
 
-DESIGN NOTES
-- Header is the same earlier dark navy animated banner; it has not been redesigned.
-- The rest of the README uses rafahim.com-inspired light-blue/cyan accents.
-- No project list or project cards are included.
-- All previously supplied social profiles are included, plus WhatsApp and email.
-- Wishly Donate link: https://wishly.bd/donate
-- Profile facts (2 years, 11 live products, 5+ core technologies) match the current portfolio copy.
-
-NOTES
-- GitHub README does not run JavaScript. The animated header is a GIF.
-- Keep README.md and assets/ at the same repository level.
-- The social destinations are retained from the URLs supplied earlier; review any account-specific link if it has changed.
+NOTE
+GitHub README does not execute custom JavaScript. The header motion is included as an animated GIF.
