@@ -1,10 +1,13 @@
 <div align="center">
-  <img src="./assets/ra-fahim-header-with-identity.gif" alt="RA Fahim — RA Fahim animated header with a matching deep-navy orbital identity badge" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/ra-fahim-header-with-identity.gif" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/ra-fahim-header-light.gif" />
+    <img src="./assets/ra-fahim-header-light.gif" alt="RA Fahim — Web Developer &amp; Creator animated header with a developer identity badge" width="100%" />
+  </picture>
 
   <p>
     <a href="https://rafahim.com/"><img src="https://img.shields.io/badge/PORTFOLIO-rafahim.com-168FC1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
     <a href="https://rafahim.com/#contact"><img src="https://img.shields.io/badge/LET'S%20TALK-Start%20a%20project-263E52?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Contact" /></a>
-    <a href="https://wishly.bd/donate"><img src="https://img.shields.io/badge/SUPPORT-168FC1?style=for-the-badge&logo=heart&logoColor=white" alt="Support" /></a>
   </p>
   <sub>WEB DEVELOPER &amp; CREATOR · BANGLADESH</sub>
 </div>
@@ -30,7 +33,7 @@ I also work with WordPress and WooCommerce, choosing the right approach for each
   <!-- PORTFOLIO_PROJECT_COUNT:START -->
 <a href="https://rafahim.com/projects"><img src="https://img.shields.io/badge/11%2B-Portfolio%20Projects-168FC1?style=for-the-badge&labelColor=0C1D37" alt="11+ portfolio projects — auto-synced from rafahim.com" /></a>
 <!-- PORTFOLIO_PROJECT_COUNT:END -->
-  <img src="https://img.shields.io/badge/%E2%88%9E-Ideas%20to%20Build-168FC1?style=for-the-badge&labelColor=0C1D37" alt="Ideas to build" />
+  <a href="https://rafahim.com/#contact"><img src="https://img.shields.io/badge/AVAILABLE-For%20New%20Projects-10B981?style=for-the-badge&labelColor=0C1D37" alt="Available for new projects" /></a>
 </p>
 
 ## What I do
@@ -59,31 +62,34 @@ Online stores, WordPress/WooCommerce solutions and custom business systems that 
 
 <p align="center"><sub>THE STACK I USE TO DESIGN, BUILD, SHIP AND IMPROVE DIGITAL PRODUCTS</sub></p>
 
-### Frontend & languages
-
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind&theme=dark&perline=5" alt="Next.js, React, TypeScript, JavaScript, HTML, CSS and Tailwind CSS" />
+  <sub>DAILY DRIVERS</sub><br />
+  <b>Next.js</b> &nbsp;·&nbsp; <b>React</b> &nbsp;·&nbsp; <b>TypeScript</b> &nbsp;·&nbsp; <b>Tailwind CSS</b> &nbsp;·&nbsp; <b>PostgreSQL</b>
 </p>
 
-### Backend & databases
+<table align="center">
+  <tr>
+    <td align="center" width="170"><b>FRONTEND</b><br /><sub>Interfaces &amp; languages</sub></td>
+    <td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind&perline=7&theme=dark" /><img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind&perline=7&theme=light" alt="nextjs, react, ts, js, html, css, tailwind" /></picture></td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>BACKEND</b><br /><sub>APIs &amp; databases</sub></td>
+    <td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma&perline=7&theme=dark" /><img src="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma&perline=7&theme=light" alt="nodejs, nestjs, supabase, postgres, mysql, sqlite, prisma" /></picture></td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>CLOUD</b><br /><sub>Hosting &amp; deployment</sub></td>
+    <td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure&perline=7&theme=dark" /><img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure&perline=7&theme=light" alt="vercel, netlify, cloudflare, aws, azure" /></picture></td>
+  </tr>
+  <tr>
+    <td align="center" width="170"><b>TOOLS</b><br /><sub>Workflow &amp; design</sub></td>
+    <td align="left"><picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma&perline=7&theme=dark" /><img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma&perline=7&theme=light" alt="git, github, gitlab, githubactions, npm, vscode, figma" /></picture></td>
+  </tr>
+</table>
 
+<details>
+<summary><b>Also familiar with</b> &nbsp;<sub>(click to expand)</sub></summary>
+<br />
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma&theme=dark&perline=5" alt="Node.js, NestJS, Supabase, PostgreSQL, MySQL, SQLite and Prisma" />
-</p>
-
-### Cloud & deployment
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure&theme=dark&perline=5" alt="Vercel, Netlify, Cloudflare, AWS and Azure" />
-</p>
-
-### Development & design tools
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma&theme=dark&perline=5" alt="Git, GitHub, GitLab, GitHub Actions, npm, VS Code and Figma" />
-</p>
-
-<p align="center"><sub>ALSO FAMILIAR WITH</sub><br />
   <img src="https://img.shields.io/badge/Sass-CC6699?style=flat-square&logo=sass&logoColor=white" alt="Sass" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" />
@@ -99,6 +105,7 @@ Online stores, WordPress/WooCommerce solutions and custom business systems that 
   <img src="https://img.shields.io/badge/Gitea-609926?style=flat-square&logo=gitea&logoColor=white" alt="Gitea" />
   <img src="https://img.shields.io/badge/Vitest-6E9F18?style=flat-square&logo=vitest&logoColor=white" alt="Vitest" />
 </p>
+</details>
 
 <p align="center"><sub>I choose tools based on the needs of each product, not the other way around.</sub></p>
 
@@ -106,23 +113,46 @@ Online stores, WordPress/WooCommerce solutions and custom business systems that 
 
 <p align="center"><sub>A COMPACT SNAPSHOT OF MY PUBLIC GITHUB WORK</sub></p>
 
-<p align="center">
-  <a href="https://github.com/rafahim">
-    <img src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&include_all_commits=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_border=true&bg_color=0C1D37&title_color=44C7F4&icon_color=22D3EE&text_color=CBD5E1&border_radius=12&custom_title=GitHub%20Overview&card_width=420" alt="RA Fahim's GitHub overview" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/rafahim">
-    <img src="https://streak-stats.demolab.com?user=rafahim&theme=dark&hide_border=true&background=0C1D37&ring=44C7F4&fire=22D3EE&currStreakLabel=44C7F4&sideLabels=CBD5E1&dates=94A3B8&card_width=420" alt="RA Fahim's GitHub contribution streak" />
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/rafahim">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=5&hide_border=true&bg_color=0C1D37&title_color=44C7F4&text_color=CBD5E1&border_radius=12&card_width=420" alt="Most used languages in RA Fahim's public repositories" />
-  </a>
-</p>
+<table align="center">
+  <tr>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/rafahim">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&include_all_commits=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&bg_color=0C1D37&title_color=44C7F4&icon_color=22D3EE&text_color=CBD5E1&border_color=1E3A5F&border_radius=12&custom_title=GitHub%20Overview" />
+        <img src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&include_all_commits=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&bg_color=F8FAFC&title_color=0284C7&icon_color=168FC1&text_color=334155&border_color=E2E8F0&border_radius=12&custom_title=GitHub%20Overview" alt="RA Fahim's GitHub overview" width="100%" />
+      </picture>
+      </a>
+    </td>
+    <td width="50%" align="center" valign="top">
+      <a href="https://github.com/rafahim">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=6&bg_color=0C1D37&title_color=44C7F4&text_color=CBD5E1&border_color=1E3A5F&border_radius=12&custom_title=Most%20Used%20Languages" />
+        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=6&bg_color=F8FAFC&title_color=0284C7&text_color=334155&border_color=E2E8F0&border_radius=12&custom_title=Most%20Used%20Languages" alt="Most used languages in RA Fahim's public repositories" width="100%" />
+      </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/rafahim">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=rafahim&hide_border=false&background=0C1D37&border=1E3A5F&stroke=1E3A5F&ring=44C7F4&fire=22D3EE&currStreakNum=CBD5E1&sideNums=CBD5E1&currStreakLabel=44C7F4&sideLabels=CBD5E1&dates=94A3B8&border_radius=12" />
+        <img src="https://streak-stats.demolab.com?user=rafahim&hide_border=false&background=F8FAFC&border=E2E8F0&stroke=E2E8F0&ring=0284C7&fire=168FC1&currStreakNum=334155&sideNums=334155&currStreakLabel=0284C7&sideLabels=334155&dates=64748B&border_radius=12" alt="RA Fahim's GitHub contribution streak" width="80%" />
+      </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <a href="https://github.com/rafahim">
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=rafahim&bg_color=0C1D37&color=94A3B8&line=44C7F4&point=CBD5E1&area=true&area_color=22D3EE&title_color=44C7F4&hide_border=true&custom_title=Contribution%20Graph&radius=12&height=260" />
+        <img src="https://github-readme-activity-graph.vercel.app/graph?username=rafahim&bg_color=F8FAFC&color=64748B&line=0284C7&point=334155&area=true&area_color=168FC1&title_color=0284C7&hide_border=true&custom_title=Contribution%20Graph&radius=12&height=260" alt="RA Fahim's GitHub contribution graph" width="100%" />
+      </picture>
+      </a>
+    </td>
+  </tr>
+</table>
 
 <p align="center"><sub>Stats update automatically. Language distribution reflects code in public repositories, not a ranking of skills.</sub></p>
 
