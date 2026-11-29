@@ -1,30 +1,33 @@
-RA FAHIM — SELECTED README SECTIONS UPDATE
-==========================================
+RA FAHIM — README REFINEMENT + PORTFOLIO COUNT AUTO-SYNC
+========================================================
 
-This package updates only these README sections:
-- At a glance
-- What I do
-- Core toolkit
-- GitHub activity
-- Find me around the web
-- Footer
+WHAT CHANGED
+- GitHub Activity cards are now compact and capped at 420px wide.
+- Core Toolkit icons use smaller, natural-size groups (5 icons per row).
+- The project metric displays the current portfolio count as N+.
+- No project cards or long project list are added; the metric links to rafahim.com/projects.
+- The original animated header, identity badge, About Me, logo, social links, WhatsApp,
+  Support destination, and footer are preserved.
 
-The original animated header, About Me, How I Work, Support section, logo and existing assets are preserved.
-
-MOBILE-FRIENDLY NOTES
-- Badges use compact flat-square styling and wrap naturally.
-- Skill icon groups use perline=4.
-- GitHub activity cards are stacked vertically with width=100%.
-- No wide multi-column tables are used in the updated sections.
+PORTFOLIO AUTO-UPDATE
+- The included GitHub Actions workflow checks https://rafahim.com/sitemap.xml every 6 hours.
+- It counts canonical /projects/<slug> URLs and updates only the project-count badge in README.md.
+- The portfolio sitemap is generated from the published project collection, so newly published
+  projects on rafahim.com are reflected after the sitemap revalidates and the next workflow run.
+- It does not copy or display project details; it only syncs the count.
+- You can also run it manually from GitHub > Actions > Sync portfolio project count > Run workflow.
 
 INSTALL
-1. Open https://github.com/rafahim/rafahim
-2. Replace README.md with this package's README.md.
-3. Keep/merge the assets folder unchanged.
-4. Commit the changes.
+1. Extract this ZIP at the root of the rafahim/rafahim repository.
+2. Replace README.md.
+3. Merge the included assets folder with the repository's existing assets folder.
+4. Add the included .github/workflows and scripts folders (merge if they already exist).
+5. Commit and push.
+6. In GitHub, open Settings > Actions > General and ensure workflow permissions allow read/write
+   access to repository contents. The workflow declares contents: write, but repository policy can
+   restrict it.
+7. Run the workflow once manually to verify the first sync. After that it runs every 6 hours.
 
-LINKS PRESERVED
-- Email: dev@rafahim.com
-- WhatsApp: https://wa.me/8801576964319
-- Support destination: https://wishly.bd/donate
-- Portfolio: https://rafahim.com/
+NOTE
+The first README badge is seeded with the currently confirmed count (11+). Automated updates
+will use the count of unique published project detail URLs in rafahim.com/sitemap.xml.

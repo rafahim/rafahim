@@ -1,0 +1,35 @@
+name: Sync portfolio project count
+
+on:
+  schedule:
+    - cron: "23 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: portfolio-project-count
+  cancel-in-progress: true
+
+jobs:
+  sync-project-count:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out profile repository
+        uses: actions/checkout@v4
+
+      - name: Sync published project count from rafahim.com
+        run: python scripts/sync_portfolio_project_count.py
+
+      - name: Commit README update when the count changes
+        run: |
+          if git diff --quiet -- README.md; then
+            echo "Project count is already up to date."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md
+          git commit -m "chore: sync portfolio project count"
+          git push

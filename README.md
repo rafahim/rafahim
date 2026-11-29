@@ -27,7 +27,9 @@ I also work with WordPress and WooCommerce, choosing the right approach for each
 
 <p align="center">
   <img src="https://img.shields.io/badge/02%2B-Years%20Building-168FC1?style=for-the-badge&labelColor=0C1D37" alt="2 plus years building" />
-  <img src="https://img.shields.io/badge/11-Portfolio%20Projects-168FC1?style=for-the-badge&labelColor=0C1D37" alt="11 portfolio projects" />
+  <!-- PORTFOLIO_PROJECT_COUNT:START -->
+<a href="https://rafahim.com/projects"><img src="https://img.shields.io/badge/11%2B-Portfolio%20Projects-168FC1?style=for-the-badge&labelColor=0C1D37" alt="11+ portfolio projects — auto-synced from rafahim.com" /></a>
+<!-- PORTFOLIO_PROJECT_COUNT:END -->
   <img src="https://img.shields.io/badge/%E2%88%9E-Ideas%20to%20Build-168FC1?style=for-the-badge&labelColor=0C1D37" alt="Ideas to build" />
 </p>
 
@@ -55,30 +57,30 @@ Online stores, WordPress/WooCommerce solutions and custom business systems that 
 
 ## Core toolkit
 
-<p align="center"><sub>THE TOOLS I USE TO DESIGN, BUILD, SHIP AND IMPROVE DIGITAL PRODUCTS</sub></p>
+<p align="center"><sub>THE STACK I USE TO DESIGN, BUILD, SHIP AND IMPROVE DIGITAL PRODUCTS</sub></p>
 
 ### Frontend & languages
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind&theme=dark&perline=4" alt="Next.js, React, TypeScript, JavaScript, HTML, CSS and Tailwind CSS" width="100%" />
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind&theme=dark&perline=5" alt="Next.js, React, TypeScript, JavaScript, HTML, CSS and Tailwind CSS" />
 </p>
 
 ### Backend & databases
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma&theme=dark&perline=4" alt="Node.js, NestJS, Supabase, PostgreSQL, MySQL, SQLite and Prisma" width="100%" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma&theme=dark&perline=5" alt="Node.js, NestJS, Supabase, PostgreSQL, MySQL, SQLite and Prisma" />
 </p>
 
 ### Cloud & deployment
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure&theme=dark&perline=4" alt="Vercel, Netlify, Cloudflare, AWS and Azure" width="100%" />
+  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure&theme=dark&perline=5" alt="Vercel, Netlify, Cloudflare, AWS and Azure" />
 </p>
 
 ### Development & design tools
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma&theme=dark&perline=4" alt="Git, GitHub, GitLab, GitHub Actions, npm, VS Code and Figma" width="100%" />
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma&theme=dark&perline=5" alt="Git, GitHub, GitLab, GitHub Actions, npm, VS Code and Figma" />
 </p>
 
 <p align="center"><sub>ALSO FAMILIAR WITH</sub><br />
@@ -102,28 +104,27 @@ Online stores, WordPress/WooCommerce solutions and custom business systems that 
 
 ## GitHub activity
 
-<p align="center"><sub>A LIVE SNAPSHOT OF MY PUBLIC GITHUB WORK</sub></p>
+<p align="center"><sub>A COMPACT SNAPSHOT OF MY PUBLIC GITHUB WORK</sub></p>
 
 <p align="center">
   <a href="https://github.com/rafahim">
-    <img src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&include_all_commits=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_border=true&bg_color=0C1D37&title_color=44C7F4&icon_color=22D3EE&text_color=CBD5E1&border_radius=12&custom_title=GitHub%20Overview" alt="RA Fahim's GitHub overview" width="100%" />
+    <img src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&include_all_commits=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_border=true&bg_color=0C1D37&title_color=44C7F4&icon_color=22D3EE&text_color=CBD5E1&border_radius=12&custom_title=GitHub%20Overview&card_width=420" alt="RA Fahim's GitHub overview" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/rafahim">
-    <img src="https://streak-stats.demolab.com?user=rafahim&theme=dark&hide_border=true&background=0C1D37&ring=44C7F4&fire=22D3EE&currStreakLabel=44C7F4&sideLabels=CBD5E1&dates=94A3B8" alt="RA Fahim's GitHub contribution streak" width="100%" />
+    <img src="https://streak-stats.demolab.com?user=rafahim&theme=dark&hide_border=true&background=0C1D37&ring=44C7F4&fire=22D3EE&currStreakLabel=44C7F4&sideLabels=CBD5E1&dates=94A3B8&card_width=420" alt="RA Fahim's GitHub contribution streak" />
   </a>
 </p>
 
 <p align="center">
   <a href="https://github.com/rafahim">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=6&hide_border=true&bg_color=0C1D37&title_color=44C7F4&text_color=CBD5E1&border_radius=12&card_width=495" alt="Most used languages in RA Fahim's public repositories" width="100%" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=5&hide_border=true&bg_color=0C1D37&title_color=44C7F4&text_color=CBD5E1&border_radius=12&card_width=420" alt="Most used languages in RA Fahim's public repositories" />
   </a>
 </p>
 
 <p align="center"><sub>Stats update automatically. Language distribution reflects code in public repositories, not a ranking of skills.</sub></p>
-
 
 ---
 
