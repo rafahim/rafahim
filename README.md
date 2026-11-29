@@ -1,15 +1,15 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1220,45:102A43,100:0891B2&height=220&section=header&text=RA%20FAHIM&fontSize=62&fontColor=F8FAFC&fontAlignY=38&desc=WEB%20DEVELOPER%20%20%7C%20%20CREATOR%20%20%7C%20%20BUILDER&descSize=15&descAlignY=60&animation=fadeIn" alt="RA Fahim profile header" />
-
-  <a href="https://readme-typing-svg.demolab.com">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=900&color=67E8F9&center=true&vCenter=true&width=720&height=42&lines=Building+useful+digital+experiences;Creating+web+apps%2C+SaaS+%26+e-commerce+products;Turning+ideas+into+real-world+solutions" alt="Animated introduction" />
-  </a>
-
-  <p>
-    <a href="https://rafahim.com/"><img src="https://img.shields.io/badge/PORTFOLIO-rafahim.com-0B1220?style=for-the-badge&logo=firefox&logoColor=67E8F9" alt="Portfolio" /></a>
-    <a href="mailto:dev@rafahim.com"><img src="https://img.shields.io/badge/CONTACT-EMAIL-0B1220?style=for-the-badge&logo=gmail&logoColor=FCA5A5" alt="Email" /></a>
-    <a href="https://github.com/rafahim"><img src="https://img.shields.io/badge/GITHUB-@rafahim-0B1220?style=for-the-badge&logo=github&logoColor=FFFFFF" alt="GitHub" /></a>
-  </p>
+  <img src="./assets/ra-fahim-header.gif" width="100%" alt="RA Fahim — Web Developer and Creator" />
+  <br />
+  <a href="https://rafahim.com/"><b>PORTFOLIO</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://sites.bd/"><b>SITES.BD</b></a>
+  &nbsp;·&nbsp;
+  <a href="https://wishly.bd/"><b>WISHLY</b></a>
+  &nbsp;·&nbsp;
+  <a href="mailto:dev@rafahim.com"><b>LET'S TALK</b></a>
+  <br /><br />
+  <img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Mono&weight=500&size=17&duration=2600&pause=900&color=64D9FF&center=true&vCenter=true&width=720&lines=I+turn+ideas+into+useful+digital+products.;Websites.+Web+apps.+SaaS.+E-commerce.;Designing+the+experience.+Building+the+system." alt="Typing introduction" />
 </div>
 
 ---
@@ -17,114 +17,113 @@
 <table>
   <tr>
     <td width="62%" valign="top">
-      <h2>👋 A little about me</h2>
-      <p>I'm <strong>RA Fahim</strong>, a Web Developer &amp; Creator from Bangladesh. I build modern websites, full-stack web applications, SaaS products, e-commerce platforms, and practical digital solutions.</p>
-      <p>I enjoy taking an idea from an early concept through design, development, deployment, and ongoing improvement. I care about thoughtful interfaces, useful features, performance, and maintainable code.</p>
-      <p>Currently, I'm growing my skills by building real products and exploring better ways to solve everyday problems with technology.</p>
+      <h2>Hey, I'm RA Fahim.</h2>
+      <p><b>Web Developer & Creator · Bangladesh</b></p>
+      <p>I build modern websites, web applications, SaaS products, e-commerce platforms and practical digital products — from the interface people use to the systems that make everything work.</p>
+      <p>I enjoy the full product journey: understanding an idea, shaping the experience, developing the frontend and backend, launching it, and improving it through real use.</p>
+      <p>My focus is simple: <b>clear design, reliable functionality and products that are genuinely useful.</b></p>
     </td>
     <td width="38%" valign="top">
-      <h2>🎯 My focus</h2>
-      <p><strong>Build</strong><br/>Full-stack apps · SaaS · E-commerce</p>
-      <p><strong>Care about</strong><br/>UI/UX · Performance · Accessibility · Clean code</p>
-      <p><strong>Based in</strong><br/>Bangladesh 🇧🇩</p>
-      <p><strong>On the web</strong><br/><a href="https://rafahim.com/">rafahim.com</a></p>
+      <h3>QUICK SNAPSHOT</h3>
+      <p>✦ 2 years of hands-on experience</p>
+      <p>✦ 11 live products featured on my portfolio</p>
+      <p>✦ Full-stack & product development</p>
+      <p>✦ Available for new projects</p>
+      <p><a href="https://rafahim.com/">More about me ↗</a></p>
     </td>
   </tr>
 </table>
 
-## 🚀 Things I build
+## Selected work
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <strong>🌐 Websites &amp; web applications</strong><br/>
-      Responsive, modern experiences for people, creators, and businesses.
+      <a href="https://sites.bd/">
+        <img src="https://res.cloudinary.com/be9ttbc0/image/upload/f_auto,q_auto,w_1000/v1793694456/portfolio/projects/preview/preview-fdf99b44-f6a3-4f27-8927-81634fc8034c.jpg" width="100%" alt="SITES.BD project preview" />
+      </a>
+      <h3><a href="https://sites.bd/">01 / SITES.BD ↗</a></h3>
+      <p>A web platform for domain and website operations — bringing domains, DNS, hosting, services, billing and account workflows into one experience.</p>
+      <sub>PRODUCT DESIGN · FRONTEND · FULL-STACK</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>⚙️ Full-stack products</strong><br/>
-      Applications that connect thoughtful interfaces with APIs and databases.
+      <a href="https://wishly.bd/">
+        <img src="https://res.cloudinary.com/be9ttbc0/image/upload/f_auto,q_auto,w_1000/v1795748723/portfolio/projects/preview/preview-b19918e8-f11c-454b-a16b-129925964ec7.jpg" width="100%" alt="Wishly project preview" />
+      </a>
+      <h3><a href="https://wishly.bd/">02 / Wishly ↗</a></h3>
+      <p>A personalized website maker for birthdays, proposals, anniversaries and special moments — create, customize and share with one link.</p>
+      <sub>FOUNDER · PRODUCT DESIGN · FULL-STACK</sub>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <strong>🚀 SaaS &amp; digital products</strong><br/>
-      Useful tools that turn ideas into products people can actually use.
+      <a href="https://eliteglobalstore.sites.bd/">
+        <img src="https://res.cloudinary.com/be9ttbc0/image/upload/f_auto,q_auto,w_1000/v1795921512/portfolio/projects/preview/preview-da24a030-3887-4fd0-869b-30a949e6af0a.jpg" width="100%" alt="Elite Global e-commerce project preview" />
+      </a>
+      <h3><a href="https://eliteglobalstore.sites.bd/">03 / Elite Global ↗</a></h3>
+      <p>An e-commerce experience covering product discovery, cart, wishlist, checkout, order tracking and store administration.</p>
+      <sub>UI IMPLEMENTATION · E-COMMERCE · FULL-STACK</sub>
     </td>
     <td width="50%" valign="top">
-      <strong>🛒 E-commerce &amp; business solutions</strong><br/>
-      Online stores, dashboards, and practical workflows for businesses.
+      <a href="https://office.globalskilllab.com/">
+        <img src="https://res.cloudinary.com/be9ttbc0/image/upload/f_auto,q_auto,w_1000/v1795835109/portfolio/projects/preview/preview-10d9ebc5-7b94-46bb-90ed-41798383d7ab.jpg" width="100%" alt="Office by Global Skill Lab project preview" />
+      </a>
+      <h3><a href="https://office.globalskilllab.com/">04 / Office by Global Skill Lab ↗</a></h3>
+      <p>A management platform for training centers, student registrations, course orders, center wallets, commissions and payouts.</p>
+      <sub>PRODUCT WORKFLOW · DASHBOARDS · FULL-STACK</sub>
     </td>
   </tr>
 </table>
 
-## ✨ Selected work
+<p align="center"><a href="https://rafahim.com/projects"><b>EXPLORE ALL 11 PROJECTS →</b></a></p>
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>💝 Wishly</h3>
-      <p>A platform for creating and sharing personalized interactive websites for birthdays, anniversaries, proposals, and other special moments.</p>
-      <a href="https://wishly.rafahim.com/"><img src="https://img.shields.io/badge/OPEN%20WISHLY-0B1220?style=for-the-badge&logo=vercel&logoColor=67E8F9" alt="Open Wishly" /></a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🌍 Personal portfolio</h3>
-      <p>A home for my work, projects, experiments, and journey as a developer and creator.</p>
-      <a href="https://rafahim.com/"><img src="https://img.shields.io/badge/VISIT%20PORTFOLIO-0B1220?style=for-the-badge&logo=firefox&logoColor=67E8F9" alt="Visit portfolio" /></a>
-    </td>
-  </tr>
-</table>
+## What I work on
 
-<p align="center"><sub>More projects and details are available on <a href="https://rafahim.com/">my portfolio</a>.</sub></p>
+| Area | Things I build |
+|:--|:--|
+| **Web experiences** | Business websites, portfolios, landing pages and responsive interfaces |
+| **Web applications** | Full-stack apps, authentication, APIs and database-backed workflows |
+| **Products & SaaS** | Product features, dashboards, admin systems and user experiences |
+| **Commerce** | E-commerce stores, WooCommerce and order-management flows |
+| **Build & improve** | Deployment, performance, SEO foundations and ongoing optimization |
 
-## 🧰 Tools I work with
+## Tools I use
 
-<p align="center">
-  <strong>Frontend</strong><br/>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,framer&perline=8" alt="Frontend technologies" />
-  <br/><br/>
-  <strong>Backend &amp; data</strong><br/>
-  <img src="https://skillicons.dev/icons?i=nodejs,supabase,postgres,mysql,prisma&perline=8" alt="Backend and database technologies" />
-  <br/><br/>
-  <strong>Platforms &amp; tools</strong><br/>
-  <img src="https://skillicons.dev/icons?i=git,github,vercel,cloudflare,wordpress,figma,vscode&perline=8" alt="Platforms and development tools" />
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,tailwind,nodejs,supabase,postgres,wordpress,git,github,vercel,cloudflare,figma&perline=7" alt="Technology stack: Next.js, React, TypeScript, Tailwind CSS, Node.js, Supabase, PostgreSQL, WordPress, Git, GitHub, Vercel, Cloudflare and Figma" />
 </p>
 
-## 📈 GitHub at a glance
+<p><b>Core focus:</b> Next.js · React · TypeScript · Tailwind CSS · Node.js · Supabase · PostgreSQL</p>
+
+## A little GitHub activity
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&hide_border=true&theme=tokyonight&rank_icon=github" alt="RA Fahim's GitHub statistics" />
-  <img width="49%" src="https://streak-stats.demolab.com?user=rafahim&theme=tokyonight&hide_border=true" alt="RA Fahim's contribution streak" />
-  <br/>
-  <img width="42%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&hide_border=true&theme=tokyonight&langs_count=6" alt="Most used programming languages" />
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&hide_title=true&hide_border=true&bg_color=00000000&title_color=64D9FF&icon_color=64D9FF&text_color=C9D1D9&include_all_commits=true" alt="RA Fahim's GitHub statistics" />
+  <img width="49%" src="https://streak-stats.demolab.com?user=rafahim&hide_border=true&background=00000000&ring=64D9FF&fire=64D9FF&currStreakLabel=64D9FF&sideLabels=C9D1D9&currStreakNum=FFFFFF&sideNums=FFFFFF&dates=8B949E" alt="GitHub contribution streak" />
 </div>
-
-## 🐍 A little contribution animation
 
 <div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/rafahim/rafahim/output/github-contribution-grid-snake-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/rafahim/rafahim/output/github-contribution-grid-snake.svg" />
-    <img alt="Snake animation over my GitHub contribution graph" src="https://raw.githubusercontent.com/rafahim/rafahim/output/github-contribution-grid-snake.svg" width="100%" />
-  </picture>
+  <img width="75%" src="https://raw.githubusercontent.com/rafahim/rafahim/output/github-contribution-grid-snake-dark.svg" alt="Animated GitHub contribution graph" />
 </div>
 
-## 🤝 Find me around the web
+## Around the web
 
-<div align="center">
-  <a href="https://linkedin.com/in/ra-fahim"><img src="https://img.shields.io/badge/LinkedIn-0B1220?style=for-the-badge&logo=linkedin&logoColor=0A66C2" alt="LinkedIn" /></a>
-  <a href="https://bsky.app/profile/ra-fahim"><img src="https://img.shields.io/badge/Bluesky-0B1220?style=for-the-badge&logo=bluesky&logoColor=0285FF" alt="Bluesky" /></a>
-  <a href="https://behance.net/itsrafahim"><img src="https://img.shields.io/badge/Behance-0B1220?style=for-the-badge&logo=behance&logoColor=1769FF" alt="Behance" /></a>
-  <a href="https://medium.com/@ra-fahim"><img src="https://img.shields.io/badge/Medium-0B1220?style=for-the-badge&logo=medium&logoColor=FFFFFF" alt="Medium" /></a>
-  <a href="https://x.com/itsrafahim"><img src="https://img.shields.io/badge/X-0B1220?style=for-the-badge&logo=x&logoColor=FFFFFF" alt="X" /></a>
-  <a href="https://youtube.com/@itsrafahim"><img src="https://img.shields.io/badge/YouTube-0B1220?style=for-the-badge&logo=youtube&logoColor=FF0000" alt="YouTube" /></a>
-  <a href="https://instagram.com/itsrafahim"><img src="https://img.shields.io/badge/Instagram-0B1220?style=for-the-badge&logo=instagram&logoColor=E4405F" alt="Instagram" /></a>
-  <a href="https://discord.gg/zTPhzYBP6"><img src="https://img.shields.io/badge/Discord-0B1220?style=for-the-badge&logo=discord&logoColor=5865F2" alt="Discord" /></a>
-</div>
+<p align="left">
+  <a href="https://linkedin.com/in/ra-fahim">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://bsky.app/profile/ra-fahim">Bluesky</a> &nbsp;·&nbsp;
+  <a href="https://behance.net/itsrafahim">Behance</a> &nbsp;·&nbsp;
+  <a href="https://x.com/itsrafahim">X</a> &nbsp;·&nbsp;
+  <a href="https://youtube.com/@itsrafahim">YouTube</a> &nbsp;·&nbsp;
+  <a href="https://codepen.io/ra-fahim">CodePen</a> &nbsp;·&nbsp;
+  <a href="mailto:dev@rafahim.com">Email</a>
+</p>
 
 ---
 
 <div align="center">
-  <h3>Thanks for stopping by ✨</h3>
-  <p><em>Thoughtful ideas. Useful products. Better experiences.</em></p>
-  <a href="https://rafahim.com/">RA Fahim · rafahim.com</a>
+  <p><b>Have an idea worth building?</b></p>
+  <p>Let's turn it into something useful.</p>
+  <a href="https://rafahim.com/">rafahim.com</a>
+  <br /><br />
+  <sub>Designed and built with purpose · RA Fahim</sub>
 </div>

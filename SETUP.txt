@@ -1,0 +1,20 @@
+RA FAHIM — GITHUB PROFILE README KIT
+
+FILES
+- README.md: replace the current profile README with this file.
+- assets/ra-fahim-header.gif: upload this folder to the root of the profile repository.
+
+INSTALL
+1) Open https://github.com/rafahim/rafahim
+2) Replace README.md with the README.md from this package.
+3) Upload the assets/ folder to the repository root. Keep the folder name and file name unchanged.
+4) Commit the changes to main.
+
+CONTRIBUTION SNAKE
+Your profile repository already has a .github/workflows/snake.yml workflow. Do NOT add a second snake workflow.
+After updating the README, open the Actions tab, select "Generate contribution snake", and run it once with workflow_dispatch. The README is configured to display the dark SVG from the output branch. The old image currently returns 404 until the workflow successfully creates/publishes that branch.
+
+NOTES
+- JavaScript cannot execute inside GitHub README files. The hero is a real animated GIF; the typing line and stats are image/SVG widgets.
+- Project screenshots load from the portfolio's Cloudinary-hosted previews.
+- This package does not change your GitHub bio, profile avatar, pinned repositories, repository settings, or account details.
