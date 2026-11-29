@@ -1,10 +1,27 @@
-RA FAHIM — GITHUB PROFILE README
+RA FAHIM — GITHUB PROFILE REFRESH
+================================
 
-1. Extract this ZIP.
-2. Replace README.md in your profile repository: https://github.com/rafahim/rafahim
-3. Upload the complete assets folder to the repository root. Keep file names unchanged.
-4. Commit your changes.
+WHAT IS INCLUDED
+- README.md — refreshed profile, no project listing
+- assets/ra-fahim-animated-header.gif — exact earlier dark animated header, reused unchanged
+- assets/developer-identity.svg — light-blue identity graphic inspired by rafahim.com
+- assets/ra-fahim-logo.webp — supplied logo used below the header in the About section
 
-The README hero now uses an animated GIF adapted from HeroIdentityOrbit.tsx in the rafahim.com source ZIP. The GIF mirrors the component's identity medallion, five orbit cards, pale cyan palette, orbit ring, and subtle floating motion. GitHub README cannot execute the original React/Framer Motion component, so it is rendered as a looping GIF.
+INSTALL
+1. Open https://github.com/rafahim/rafahim
+2. Replace the repository's README.md with this package's README.md
+3. Upload/merge the included assets folder at the repository root
+4. Commit changes
 
-The rest of the README, original logo, all social links, and the Support link remain unchanged. Support points to https://wishly.bd/donate.
+DESIGN NOTES
+- Header is the same earlier dark navy animated banner; it has not been redesigned.
+- The rest of the README uses rafahim.com-inspired light-blue/cyan accents.
+- No project list or project cards are included.
+- All previously supplied social profiles are included, plus WhatsApp and email.
+- Wishly Donate link: https://wishly.bd/donate
+- Profile facts (2 years, 11 live products, 5+ core technologies) match the current portfolio copy.
+
+NOTES
+- GitHub README does not run JavaScript. The animated header is a GIF.
+- Keep README.md and assets/ at the same repository level.
+- The social destinations are retained from the URLs supplied earlier; review any account-specific link if it has changed.
