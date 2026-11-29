@@ -13,7 +13,7 @@
 
 ## A little about me
 
-<img align="right" src="./assets/ra-fahim-logo.webp" width="148" alt="RA Fahim personal logo" />
+<img align="right" src="./assets/ra-fahim-logo.png" width="148" alt="RA Fahim personal logo" />
 
 Hi, I'm **RA Fahim**, a Web Developer &amp; Creator from Bangladesh. I build modern websites, web applications, SaaS products, e-commerce platforms and practical digital products.
 
