@@ -1,10 +1,10 @@
 <div align="center">
-  <img src="./assets/ra-fahim-animated-header.gif" alt="RA Fahim — Web Developer and Creator" width="100%" />
+  <img src="./assets/ra-fahim-identity-orbit.gif" alt="RA Fahim — Developer Identity Orbital" width="100%" />
 
   <p>
     <a href="https://rafahim.com/"><img src="https://img.shields.io/badge/PORTFOLIO-rafahim.com-168FC1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
     <a href="https://rafahim.com/#contact"><img src="https://img.shields.io/badge/LET'S%20TALK-Start%20a%20project-263E52?style=for-the-badge&logo=minutemailer&logoColor=white" alt="Contact" /></a>
-    <a href="https://wishly.bd/donate"><img src="https://img.shields.io/badge/SUPPORT-WISHLY-168FC1?style=for-the-badge&logo=heart&logoColor=white" alt="Support Wishly" /></a>
+    <a href="https://wishly.bd/donate"><img src="https://img.shields.io/badge/SUPPORT-168FC1?style=for-the-badge&logo=heart&logoColor=white" alt="Support" /></a>
   </p>
   <sub>WEB DEVELOPER &amp; CREATOR · BANGLADESH</sub>
 </div>
@@ -121,12 +121,12 @@ I also work with WordPress and WooCommerce, choosing the right approach for each
 ---
 
 <div align="center">
-  <h2>Support Wishly 💙</h2>
-  <p><strong>Wishly</strong> helps people create and share personalised websites for birthdays, anniversaries, proposals and other meaningful moments.</p>
-  <p>If you value the platform and would like to support its continued development, you can contribute through its official donation page.</p>
-  <a href="https://wishly.bd/donate"><img src="https://img.shields.io/badge/DONATE%20TO%20WISHLY-Support%20the%20platform-168FC1?style=for-the-badge&logo=heart&logoColor=white" alt="Donate to Wishly" /></a>
+  <h2>Support 💙</h2>
+  <p>Your support helps independent digital products grow and continue creating useful experiences for people.</p>
+  <p>Contributions are handled securely through the official donation page.</p>
+  <a href="https://wishly.bd/donate"><img src="https://img.shields.io/badge/SUPPORT-Support%20independent%20digital%20products-168FC1?style=for-the-badge&logo=heart&logoColor=white" alt="Support" /></a>
   <br />
-  <sub>Thank you for supporting an independent digital product.</sub>
+  <sub>Thank you for your support.</sub>
 </div>
 
 ---

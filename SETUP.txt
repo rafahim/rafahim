@@ -1,13 +1,10 @@
 RA FAHIM — GITHUB PROFILE README
 
-1. Open your profile repository: https://github.com/rafahim/rafahim
-2. Replace the root README.md with the README.md from this package.
-3. Upload the complete assets folder to the repository root (merge/replace its contents).
-4. Commit the changes.
+1. Extract this ZIP.
+2. Replace README.md in your profile repository: https://github.com/rafahim/rafahim
+3. Upload the complete assets folder to the repository root. Keep file names unchanged.
+4. Commit your changes.
 
-IMPORTANT
-- The original approved dark animated header is preserved unchanged.
-- The orbit/identity graphic section has been removed.
-- The About section uses a simple right-aligned logo instead of an HTML table, avoiding raw Markdown/HTML rendering issues.
-- No project listing is included.
-- Wishly donation page: https://wishly.bd/donate
+The README hero now uses an animated GIF adapted from HeroIdentityOrbit.tsx in the rafahim.com source ZIP. The GIF mirrors the component's identity medallion, five orbit cards, pale cyan palette, orbit ring, and subtle floating motion. GitHub README cannot execute the original React/Framer Motion component, so it is rendered as a looping GIF.
+
+The rest of the README, original logo, all social links, and the Support link remain unchanged. Support points to https://wishly.bd/donate.
