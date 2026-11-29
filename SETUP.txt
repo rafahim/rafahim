@@ -1,20 +1,23 @@
-RA FAHIM — DARK MATCHED IDENTITY HEADER
-======================================
+RA FAHIM — GITHUB PROFILE README
+================================
 
-WHAT CHANGED
-- The original animated header text and left side remain unchanged.
-- The right-side identity badge background now uses the same deep-navy palette as the original header.
-- The pale blue/white identity panel has been removed.
-- Orbit rings, cards and the central identity medallion use cyan/blue accents with dark navy surfaces.
-- No project listing is included in the README.
-- All supplied social links remain grouped by category.
-- The donation button label is only “Support” and links to https://wishly.bd/donate.
+FILES
+- README.md: complete GitHub profile README
+- assets/: animated header and RA Fahim logo
+- toolkit-preview.png: preview of the redesigned Core toolkit section
 
 INSTALL
-1. Open https://github.com/rafahim/rafahim
-2. Replace README.md with this package's README.md
-3. Upload/merge the complete assets folder at repository root
-4. Commit changes
+1. Open your profile repository: https://github.com/rafahim/rafahim
+2. Replace its README.md with this package's README.md.
+3. Upload the complete assets folder to the repository root (merge/replace existing files with the same names).
+4. Commit the changes.
+
+CORE TOOLKIT
+The Core toolkit uses Skill Icons (skillicons.dev) with dark icon backgrounds and
+a compact 2x2 category layout. A small "Also in my toolbox" row covers additional
+tools that do not have a matching Skill Icons image in the selected icon set.
 
 NOTE
-GitHub README does not execute custom JavaScript. The header motion is included as an animated GIF.
+The README uses external image services for the Skill Icons, Shields badges and
+GitHub statistics. Their images require an internet connection and may be
+temporarily unavailable if those services experience downtime.
