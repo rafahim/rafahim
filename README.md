@@ -25,153 +25,99 @@ I also work with WordPress and WooCommerce, choosing the right approach for each
 
 ## At a glance
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="33%">
-        <h2>02</h2>
-        <sub><strong>YEARS BUILDING</strong></sub>
-      </td>
-      <td align="center" width="33%">
-        <h2>11</h2>
-        <sub><strong>LIVE PRODUCTS</strong></sub>
-      </td>
-      <td align="center" width="33%">
-        <h2>05+</h2>
-        <sub><strong>CORE TECHNOLOGIES</strong></sub>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/02-Years%20Building-0C1D37?style=for-the-badge&labelColor=12314F&color=168FC1" alt="2 years building" />
+  <img src="https://img.shields.io/badge/11-Live%20Products-0C1D37?style=for-the-badge&labelColor=12314F&color=168FC1" alt="11 live products" />
+  <img src="https://img.shields.io/badge/05%2B-Core%20Technologies-0C1D37?style=for-the-badge&labelColor=12314F&color=168FC1" alt="5+ core technologies" />
+</p>
 
 ## What I do
 
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>01 &nbsp; Web development</h3>
-      Responsive business websites and custom web experiences with clear structure, polished interfaces and strong mobile usability.
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 &nbsp; SaaS &amp; web applications</h3>
-      Database-backed products with authentication, APIs, dashboards, admin tools and workflows built around real needs.
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>03 &nbsp; E-commerce solutions</h3>
-      Online stores and commerce workflows, including WooCommerce, product management, checkout and order operations.
-    </td>
-    <td width="50%" valign="top">
-      <h3>04 &nbsp; WordPress &amp; integrations</h3>
-      WordPress websites, customisation, plugin setup, API connections, deployment and ongoing optimisation.
-    </td>
-  </tr>
-</table>
+### Web development
+Responsive business websites and custom web experiences, with careful attention to clear structure, polished interfaces and mobile usability.
+
+### SaaS & web applications
+Database-backed products with authentication, APIs, dashboards, admin tools and workflows built around real needs.
+
+### E-commerce solutions
+Online stores and commerce workflows, including WooCommerce, product management, checkout and order operations.
+
+### WordPress & integrations
+WordPress websites, customisation, plugin setup, API connections, deployment and ongoing optimisation.
 
 ## How I work
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="25%" valign="top">
-        <h2>01</h2>
-        <strong>Understand</strong><br />
-        <sub>Find the real need.</sub>
-      </td>
-      <td align="center" width="25%" valign="top">
-        <h2>02</h2>
-        <strong>Design</strong><br />
-        <sub>Shape the experience.</sub>
-      </td>
-      <td align="center" width="25%" valign="top">
-        <h2>03</h2>
-        <strong>Build</strong><br />
-        <sub>Create reliable solutions.</sub>
-      </td>
-      <td align="center" width="25%" valign="top">
-        <h2>04</h2>
-        <strong>Improve</strong><br />
-        <sub>Launch, learn and refine.</sub>
-      </td>
-    </tr>
-  </table>
-</div>
+<p align="center">
+  <img src="https://img.shields.io/badge/01-UNDERSTAND-0C1D37?style=for-the-badge&labelColor=12314F&color=168FC1" alt="Understand" />
+  <img src="https://img.shields.io/badge/02-DESIGN-0C1D37?style=for-the-badge&labelColor=12314F&color=168FC1" alt="Design" />
+  <img src="https://img.shields.io/badge/03-BUILD-0C1D37?style=for-the-badge&labelColor=12314F&color=168FC1" alt="Build" />
+  <img src="https://img.shields.io/badge/04-IMPROVE-0C1D37?style=for-the-badge&labelColor=12314F&color=168FC1" alt="Improve" />
+</p>
+
+<p align="center"><sub>Understand the need · Shape the experience · Build reliably · Launch and improve</sub></p>
 
 ## Core toolkit
 
+<p align="center"><sub>THE TOOLS I USE TO DESIGN, BUILD, SHIP AND IMPROVE DIGITAL PRODUCTS</sub></p>
+
+### Frontend & languages
+
 <p align="center">
-  <sub>A CURATED TOOLKIT FOR BUILDING, SHIPPING &amp; IMPROVING DIGITAL PRODUCTS</sub>
+  <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,sass,php,java&theme=dark&perline=4" alt="Next.js, React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Sass, PHP and Java" />
 </p>
 
-<table align="center" width="100%" cellpadding="14" cellspacing="0">
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <h3>01 &nbsp; Frontend &amp; Languages</h3>
-      <img src="https://skillicons.dev/icons?i=nextjs,react,ts,js,html,css,tailwind,sass,php,java&amp;theme=dark&amp;perline=5" alt="Next.js, React, TypeScript, JavaScript, HTML, CSS, Tailwind CSS, Sass, PHP and Java" />
-    </td>
-    <td align="center" valign="top" width="50%">
-      <h3>02 &nbsp; Backend &amp; Data</h3>
-      <img src="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma,firebase,appwrite&amp;theme=dark&amp;perline=5" alt="Node.js, NestJS, Supabase, PostgreSQL, MySQL, SQLite, Prisma, Firebase and Appwrite" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <h3>03 &nbsp; Cloud &amp; Platforms</h3>
-      <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure,wordpress&amp;theme=dark&amp;perline=4" alt="Vercel, Netlify, Cloudflare, AWS, Azure and WordPress" />
-    </td>
-    <td align="center" valign="top" width="50%">
-      <h3>04 &nbsp; Developer Tools &amp; Design</h3>
-      <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma,vitest,powershell&amp;theme=dark&amp;perline=5" alt="Git, GitHub, GitLab, GitHub Actions, npm, VS Code, Figma, Vitest and PowerShell" />
-    </td>
-  </tr>
-</table>
+### Backend & data
 
 <p align="center">
-  <sub>ALSO IN MY TOOLBOX</sub><br />
-  <img src="https://img.shields.io/badge/Framer_Motion-0C1D37?style=flat-square&amp;logo=framer&amp;logoColor=58C7F3" alt="Framer Motion" />
-  <img src="https://img.shields.io/badge/JWT-0C1D37?style=flat-square&amp;logo=jsonwebtokens&amp;logoColor=white" alt="JWT" />
-  <img src="https://img.shields.io/badge/Render-0C1D37?style=flat-square&amp;logo=render&amp;logoColor=white" alt="Render" />
-  <img src="https://img.shields.io/badge/Oracle-0C1D37?style=flat-square&amp;logo=oracle&amp;logoColor=F80000" alt="Oracle" />
-  <img src="https://img.shields.io/badge/Gitea-0C1D37?style=flat-square&amp;logo=gitea&amp;logoColor=white" alt="Gitea" />
+  <img src="https://skillicons.dev/icons?i=nodejs,nestjs,supabase,postgres,mysql,sqlite,prisma,firebase,appwrite&theme=dark&perline=4" alt="Node.js, NestJS, Supabase, PostgreSQL, MySQL, SQLite, Prisma, Firebase and Appwrite" />
+</p>
+
+### Cloud, platforms & CMS
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=vercel,netlify,cloudflare,aws,azure,wordpress&theme=dark&perline=4" alt="Vercel, Netlify, Cloudflare, AWS, Azure and WordPress" />
+</p>
+
+### Developer tools & design
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,gitlab,githubactions,npm,vscode,figma,vitest,powershell&theme=dark&perline=4" alt="Git, GitHub, GitLab, GitHub Actions, npm, VS Code, Figma, Vitest and PowerShell" />
 </p>
 
 <p align="center">
-  <sub>I choose tools based on each product's requirements rather than forcing one stack into every project.</sub>
+  <sub>ALSO WORK WITH</sub><br />
+  <img src="https://img.shields.io/badge/Framer_Motion-0C1D37?style=flat-square&logo=framer&logoColor=58C7F3" alt="Framer Motion" />
+  <img src="https://img.shields.io/badge/JWT-0C1D37?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT" />
+  <img src="https://img.shields.io/badge/Render-0C1D37?style=flat-square&logo=render&logoColor=white" alt="Render" />
+  <img src="https://img.shields.io/badge/Oracle-0C1D37?style=flat-square&logo=oracle&logoColor=F80000" alt="Oracle" />
+  <img src="https://img.shields.io/badge/Gitea-0C1D37?style=flat-square&logo=gitea&logoColor=white" alt="Gitea" />
 </p>
+
+<p align="center"><sub>I choose tools based on the needs of each product, not the other way around.</sub></p>
 
 ## GitHub activity
 
-<p align="center">
-  <sub>AN OVERVIEW OF MY GITHUB CONTRIBUTIONS &amp; REPOSITORY LANGUAGES</sub>
-</p>
-
-<table align="center" width="100%" border="0" cellpadding="8" cellspacing="0">
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/rafahim">
-        <img
-          src="https://github-readme-stats.vercel.app/api?username=rafahim&amp;show_icons=true&amp;include_all_commits=true&amp;hide=prs%2Cissues%2Ccontribs&amp;hide_rank=true&amp;hide_border=true&amp;bg_color=0C1D37&amp;title_color=44C7F4&amp;icon_color=22D3EE&amp;text_color=CBD5E1&amp;border_radius=12&amp;custom_title=RA%20Fahim%27s%20GitHub%20Overview"
-          alt="RA Fahim's GitHub overview"
-          width="100%"
-        />
-      </a>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <a href="https://github.com/rafahim">
-        <img
-          src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0C1D37&amp;title_color=44C7F4&amp;text_color=CBD5E1&amp;border_radius=12&amp;card_width=460"
-          alt="Most used languages in RA Fahim's public repositories"
-          width="100%"
-        />
-      </a>
-    </td>
-  </tr>
-</table>
+<p align="center"><sub>A LIVE SNAPSHOT OF MY PUBLIC GITHUB WORK</sub></p>
 
 <p align="center">
-  <sub>Stats update automatically. Language distribution reflects code in public repositories, not a ranking of skills.</sub>
+  <a href="https://github.com/rafahim">
+    <img src="https://github-readme-stats.vercel.app/api?username=rafahim&show_icons=true&include_all_commits=true&hide=prs%2Cissues%2Ccontribs&hide_rank=true&hide_border=true&bg_color=0C1D37&title_color=44C7F4&icon_color=22D3EE&text_color=CBD5E1&border_radius=14&custom_title=RA%20Fahim%27s%20GitHub%20Overview" alt="RA Fahim's GitHub overview" width="100%" />
+  </a>
 </p>
+
+<p align="center">
+  <a href="https://github.com/rafahim">
+    <img src="https://streak-stats.demolab.com?user=rafahim&theme=dark&hide_border=true&background=0C1D37&ring=44C7F4&fire=22D3EE&currStreakLabel=44C7F4&sideLabels=CBD5E1&dates=94A3B8" alt="RA Fahim's GitHub contribution streak" width="100%" />
+  </a>
+</p>
+
+<p align="center">
+  <a href="https://github.com/rafahim">
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=rafahim&layout=compact&langs_count=8&hide_border=true&bg_color=0C1D37&title_color=44C7F4&text_color=CBD5E1&border_radius=14&card_width=495" alt="Most used languages in RA Fahim's public repositories" width="100%" />
+  </a>
+</p>
+
+<p align="center"><sub>Stats update automatically. Language distribution reflects code in public repositories, not a ranking of skills.</sub></p>
 
 ---
 
@@ -190,56 +136,48 @@ I also work with WordPress and WooCommerce, choosing the right approach for each
 
 <p align="center">
   <sub>CONNECT &nbsp;·&nbsp; COLLABORATE &nbsp;·&nbsp; CREATE</sub><br />
-  <span>Follow my work, explore what I create, or get in touch.</span>
+  Follow my work, explore what I create, or get in touch.
 </p>
 
-<table align="center" width="100%">
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <h3>01 &nbsp; Social &amp; Community</h3>
-      <p>
-        <a href="https://bsky.app/profile/ra-fahim"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&amp;logo=bluesky&amp;logoColor=white" alt="Bluesky" /></a>
-        <a href="https://facebook.com/itsrafahim"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&amp;logo=facebook&amp;logoColor=white" alt="Facebook" /></a>
-        <a href="https://instagram.com/itsrafahim"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&amp;logo=instagram&amp;logoColor=white" alt="Instagram" /></a>
-        <a href="https://linkedin.com/in/ra-fahim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&amp;logo=linkedin&amp;logoColor=white" alt="LinkedIn" /></a>
-        <a href="https://x.com/itsrafahim"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&amp;logo=x&amp;logoColor=white" alt="X" /></a>
-        <a href="https://discord.gg/zTPhzYBP6"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&amp;logo=discord&amp;logoColor=white" alt="Discord" /></a>
-        <a href="https://reddit.com/user/itsrafahim"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&amp;logo=reddit&amp;logoColor=white" alt="Reddit" /></a>
-        <a href="https://quora.com/profile/RA-Fahim-6-1"><img src="https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&amp;logo=quora&amp;logoColor=white" alt="Quora" /></a>
-      </p>
-      <sub>Updates, conversations, and developer communities.</sub>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <h3>02 &nbsp; Creative &amp; Developer Platforms</h3>
-      <p>
-        <a href="https://behance.net/itsrafahim"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&amp;logo=behance&amp;logoColor=white" alt="Behance" /></a>
-        <a href="https://medium.com/@ra-fahim"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&amp;logo=medium&amp;logoColor=white" alt="Medium" /></a>
-        <a href="https://pinterest.com/itsrafahim"><img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&amp;logo=pinterest&amp;logoColor=white" alt="Pinterest" /></a>
-        <a href="https://stackoverflow.com/users/ra-fahim"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&amp;logo=stackoverflow&amp;logoColor=white" alt="Stack Overflow" /></a>
-        <a href="https://codepen.io/ra-fahim"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&amp;logo=codepen&amp;logoColor=white" alt="CodePen" /></a>
-      </p>
-      <sub>Design inspiration, writing, and code experiments.</sub>
-    </td>
-  </tr>
-  <tr>
-    <td align="center" valign="top" width="50%">
-      <h3>03 &nbsp; Video &amp; Streaming</h3>
-      <p>
-        <a href="https://youtube.com/@itsrafahim"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&amp;logo=youtube&amp;logoColor=white" alt="YouTube" /></a>
-        <a href="https://tiktok.com/@itsrafahim"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&amp;logo=tiktok&amp;logoColor=white" alt="TikTok" /></a>
-        <a href="https://twitch.tv/itsrafahim"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&amp;logo=twitch&amp;logoColor=white" alt="Twitch" /></a>
-      </p>
-      <sub>Videos, demos, and live content.</sub>
-    </td>
-    <td align="center" valign="top" width="50%">
-      <h3>04 &nbsp; Direct Contact</h3>
-      <p>
-        <a href="mailto:dev@rafahim.com"><img src="https://img.shields.io/badge/Email-Contact%20RA%20Fahim-D14836?style=for-the-badge&amp;logo=gmail&amp;logoColor=white" alt="Email RA Fahim" /></a>
-      </p>
-      <sub>For collaborations, projects, and enquiries.</sub>
-    </td>
-  </tr>
-</table>
+### Social & community
+
+<p align="center">
+  <a href="https://bsky.app/profile/ra-fahim"><img src="https://img.shields.io/badge/Bluesky-0285FF?style=for-the-badge&logo=bluesky&logoColor=white" alt="Bluesky" /></a>
+  <a href="https://facebook.com/itsrafahim"><img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" alt="Facebook" /></a>
+  <a href="https://instagram.com/itsrafahim"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
+  <a href="https://linkedin.com/in/ra-fahim"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://x.com/itsrafahim"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
+  <a href="https://discord.gg/zTPhzYBP6"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://reddit.com/user/itsrafahim"><img src="https://img.shields.io/badge/Reddit-FF4500?style=for-the-badge&logo=reddit&logoColor=white" alt="Reddit" /></a>
+  <a href="https://quora.com/profile/RA-Fahim-6-1"><img src="https://img.shields.io/badge/Quora-B92B27?style=for-the-badge&logo=quora&logoColor=white" alt="Quora" /></a>
+</p>
+
+### Creative & developer platforms
+
+<p align="center">
+  <a href="https://behance.net/itsrafahim"><img src="https://img.shields.io/badge/Behance-1769FF?style=for-the-badge&logo=behance&logoColor=white" alt="Behance" /></a>
+  <a href="https://medium.com/@ra-fahim"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" alt="Medium" /></a>
+  <a href="https://pinterest.com/itsrafahim"><img src="https://img.shields.io/badge/Pinterest-E60023?style=for-the-badge&logo=pinterest&logoColor=white" alt="Pinterest" /></a>
+  <a href="https://stackoverflow.com/users/ra-fahim"><img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stackoverflow&logoColor=white" alt="Stack Overflow" /></a>
+  <a href="https://codepen.io/ra-fahim"><img src="https://img.shields.io/badge/CodePen-000000?style=for-the-badge&logo=codepen&logoColor=white" alt="CodePen" /></a>
+</p>
+
+### Video & streaming
+
+<p align="center">
+  <a href="https://youtube.com/@itsrafahim"><img src="https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube" /></a>
+  <a href="https://tiktok.com/@itsrafahim"><img src="https://img.shields.io/badge/TikTok-000000?style=for-the-badge&logo=tiktok&logoColor=white" alt="TikTok" /></a>
+  <a href="https://twitch.tv/itsrafahim"><img src="https://img.shields.io/badge/Twitch-9146FF?style=for-the-badge&logo=twitch&logoColor=white" alt="Twitch" /></a>
+</p>
+
+### Direct contact
+
+<p align="center">
+  <a href="mailto:dev@rafahim.com"><img src="https://img.shields.io/badge/Email-dev%40rafahim.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email RA Fahim" /></a>
+  <a href="https://wa.me/8801576964319"><img src="https://img.shields.io/badge/WhatsApp-Chat%20with%20me-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp RA Fahim" /></a>
+</p>
+
+<p align="center"><sub>For collaborations, project enquiries and conversations.</sub></p>
 
 ---
 
