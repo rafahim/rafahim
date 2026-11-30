@@ -31,7 +31,7 @@ I also work with WordPress and WooCommerce, choosing the right approach for each
 <p align="center">
   <img src="https://img.shields.io/badge/02%2B-Years%20Building-168FC1?style=for-the-badge&labelColor=0C1D37" alt="2 plus years building" />
   <!-- PORTFOLIO_PROJECT_COUNT:START -->
-<a href="https://rafahim.com/projects"><img src="https://img.shields.io/badge/11%2B-Portfolio%20Projects-168FC1?style=for-the-badge&labelColor=0C1D37" alt="11+ portfolio projects — auto-synced from rafahim.com" /></a>
+<a href="https://rafahim.com/projects"><img src="https://img.shields.io/badge/15%2B-Portfolio%20Projects-168FC1?style=for-the-badge&labelColor=0C1D37" alt="15+ portfolio projects — auto-synced from rafahim.com" /></a>
 <!-- PORTFOLIO_PROJECT_COUNT:END -->
   <a href="https://rafahim.com/#contact"><img src="https://img.shields.io/badge/AVAILABLE-For%20New%20Projects-10B981?style=for-the-badge&labelColor=0C1D37" alt="Available for new projects" /></a>
 </p>
